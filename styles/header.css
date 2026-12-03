@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
+.headerPege {
+    position:fixed;
+    top: 0;
+    left: 0;
+    height: 60px;
+    width: 100%;
+    background-color: rgba(66, 69, 70, 0.144);
+    backdrop-filter: blur(8px);
+    display: flex;
+    justify-content: center;
+    padding: 10px;
+}
+.containerHeader {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    width: 80%;
+    align-items: center;
+}
+.headerLogo {
+    width: 30px;
+}
+.LinkMenu {
+    margin-right: 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+}
+.LinkMenu:hover {
+    font-size: 19px;
+    color: rgb(194, 194, 194);
+}
+.iconMeu img {
+    width: 20px;
+    margin-left: 10px;
+}
+
+@media (max-width: 700px) {
+    .headerPege {
+        backdrop-filter: blur(18px);
+    }       
+    .containerHeader {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        width: 100%;
+        align-items: center;
+    }
+    .headerLogo {
+        width: 20px;
+    }
+    .LinkMenu {
+        margin-right: 5px;
+        text-decoration: none;
+        font-size: 12px;
+    }
+    .iconMeu img {
+        width: 10px;
+        margin-left: 5px;
+    }
+    
+}

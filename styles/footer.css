@@ -1,0 +1,233 @@
+
+/* ==============================
+   FOOTER - ESTILIZAÇÃO EXCLUSIVA
+============================== */
+
+.footer-section {
+    width: 100%;
+    background: linear-gradient(135deg, #24151e, #000000, #24151e);
+    color: #fff;
+    padding: 55px 8% 20px;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+/* EFEITO DE ILUMINAÇÃO */
+
+.footer-section::before {
+    content: "";
+    position: absolute;
+    width: 250px;
+    height: 250px;
+    background: rgba(226, 166, 190, 0.12);
+    border-radius: 50%;
+    filter: blur(80px);
+    top: -100px;
+    left: -80px;
+    pointer-events: none;
+}
+
+/* CONTAINER */
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    position: relative;
+    z-index: 1;
+}
+
+/* LOGO */
+
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.footer-brand-logo {
+    width: 50px;
+    max-width: 100%;
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.footer-brand-logo:hover {
+    transform: scale(1.08) rotate(-3deg);
+    filter: drop-shadow(0 0 12px rgba(255, 192, 203, 0.5));
+}
+
+.footer-brand p {
+    color: #e8cbd7;
+    font-size: 13px;
+    text-align: center;
+    margin: 0;
+}
+
+/* NAVEGAÇÃO */
+
+.footer-navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+}
+
+.footer-navigation-link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 15px;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.footer-navigation-link::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -7px;
+    left: 0;
+    background: #e8a8c1;
+    transition: width 0.3s ease;
+}
+
+.footer-navigation-link:hover {
+    color: #e8a8c1;
+}
+
+.footer-navigation-link:hover::after {
+    width: 100%;
+}
+
+/* REDES SOCIAIS */
+
+.footer-social {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.footer-social-title {
+    font-size: 13px;
+    color: #e8cbd7;
+}
+
+.footer-social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.footer-social-link {
+    width: 43px;
+    height: 43px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(255,255,255,0.3);
+    border-radius: 50%;
+    transition: all 0.35s ease;
+}
+
+.footer-social-link img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    transition: transform 0.35s ease;
+}
+
+.footer-social-link:hover {
+    background: #e8a8c1;
+    border-color: #e8a8c1;
+    transform: translateY(-6px);
+    box-shadow: 0 5px 18px rgba(232,168,193,0.35);
+}
+
+.footer-social-link:hover img {
+    transform: scale(1.15);
+}
+
+/* RODAPÉ INFERIOR */
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 45px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    color: #cdb5c0;
+    font-size: 12px;
+    position: relative;
+    z-index: 1;
+}
+
+.footer-bottom p {
+    margin: 0;
+}
+
+/* TABLETS */
+
+@media (max-width: 850px) {
+    .footer-container {
+        flex-direction: column;
+        gap: 35px;
+    }
+
+    .footer-navigation {
+        gap: 20px;
+    }
+}
+
+/* CELULARES */
+
+@media (max-width: 480px) {
+    .footer-section {
+        padding: 40px 20px 20px;
+    }
+
+    .footer-brand-logo {
+        width: 115px;
+    }
+
+    .footer-navigation {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        text-align: center;
+        gap: 22px 35px;
+    }
+
+    .footer-social {
+        margin-top: 5px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        margin-top: 35px;
+    }
+}
+
+/* ACESSIBILIDADE */
+
+@media (prefers-reduced-motion: reduce) {
+    .footer-section *,
+    .footer-section *::before,
+    .footer-section *::after {
+        transition: none !important;
+        animation: none !important;
+    }
+}
+
+.dev {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+}

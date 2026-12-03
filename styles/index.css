@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    box-sizing: border-box;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&display=swap');
+
+
+.indexMain {
+    background-image: url(../assets/homebg.webp);
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.containerMain{
+    width: 100%;
+    margin-left: 0%;
+    display: flex;
+}
+
+.Hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 40%;
+    margin-left: 5%;
+}
+.LogoHero {
+    width: 50%;
+    margin-bottom: 20px;
+}
+.description {
+    padding: 10px;
+    text-align: center;
+    color: rgb(255, 255, 255);
+    margin-bottom: 20px;
+    font-size: 15px;
+    font-family: "Cinzel";
+    font-weight: 500;
+}
+
+.butonHero {
+    width: 40%;
+    height: 40px;
+    border-radius: 8px;
+    font-size: 18px;
+    font-family: "Cinzel", serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+}
+.LinkButtonHero {
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+}
+.butonHero:hover {
+    box-shadow: 1px 2px 18px 1px rgb(194, 194, 194);
+    color: rgb(194, 194, 194);
+}
+
+@media(max-width: 700px){
+
+    .indexMain {
+        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+                    url("../assets/homebg.webp") center / cover no-repeat;
+    
+    }
+
+    .containerMain{
+        width: 100%;
+        margin-left: 0%;
+        display: flex;
+    }
+
+    .Hero {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 90%;
+        margin-left: 5%;
+    }
+    .butonHero {
+        width: 50%;
+    }
+}
