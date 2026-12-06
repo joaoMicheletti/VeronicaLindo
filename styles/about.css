@@ -1,0 +1,269 @@
+
+/* =========================================
+   LUXURY COMING SOON
+========================================= */
+*{
+    margin: 0;
+    padding: 0 ;
+}
+
+.luxury-coming {
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  min-height: 600px;
+  min-height: 100svh;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  padding: 80px 24px;
+
+  overflow: hidden;
+  background: #171211;
+  color: #fff;
+}
+
+/* Background decoration */
+
+.luxury-coming__background {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background:
+    radial-gradient(
+      ellipse at 50% 45%,
+      rgba(217, 170, 167, 0.10) 0%,
+      rgba(23, 18, 17, 0) 65%
+    );
+}
+
+/* Content */
+
+.luxury-coming__content {
+  width: 100%;
+  max-width: 720px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  text-align: center;
+}
+
+/* Eyebrow */
+
+.luxury-coming__eyebrow {
+  margin-bottom: 35px;
+
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 3px;
+
+  color: #d9aaa7;
+}
+
+/* Ornament */
+
+.luxury-coming__ornament {
+  margin-bottom: 25px;
+
+  font-family: Georgia, serif;
+  font-size: 42px;
+  font-weight: 300;
+
+  color: #d9aaa7;
+}
+
+/* Title */
+
+.luxury-coming__title {
+  margin: 0 0 25px;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(42px, 6vw, 72px);
+  font-weight: 400;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+}
+
+.luxury-coming__title span {
+  display: block;
+  color: #d9aaa7;
+}
+
+/* Description */
+
+.luxury-coming__description {
+  max-width: 490px;
+  margin: 0;
+
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 2;
+
+  color: rgba(255, 255, 255, 0.68);
+}
+
+/* Divider */
+
+.luxury-coming__divider {
+  width: 150px;
+  margin: 35px 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.luxury-coming__divider span {
+  flex: 1;
+  height: 1px;
+  background: rgba(217, 170, 167, 0.4);
+}
+
+.luxury-coming__divider i {
+  font-family: Georgia, serif;
+  font-size: 16px;
+  font-style: normal;
+  color: #d9aaa7;
+}
+
+/* Status */
+
+.luxury-coming__status {
+  margin: 0 0 30px;
+
+  font-family: Georgia, serif;
+  font-size: 18px;
+  font-style: italic;
+
+  color: #d9aaa7;
+}
+
+/* Link */
+
+.luxury-coming__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding-bottom: 8px;
+
+  border-bottom: 1px solid rgba(217, 170, 167, 0.6);
+
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 1px;
+
+  color: #fff;
+  text-decoration: none;
+
+  transition: color 0.25s ease;
+}
+
+.luxury-coming__link:hover {
+  color: #d9aaa7;
+}
+
+/* Signature */
+
+.luxury-coming__signature {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+
+  font-family: Arial, sans-serif;
+  font-size: 9px;
+  letter-spacing: 3px;
+
+  color: rgba(255, 255, 255, 0.35);
+  white-space: nowrap;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+  .luxury-coming {
+    padding: 70px 30px;
+  }
+
+  .luxury-coming__content {
+    max-width: 580px;
+  }
+
+  .luxury-coming__title {
+    font-size: clamp(40px, 7vw, 58px);
+  }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+  .luxury-coming {
+    min-height: 100svh;
+    padding: 65px 22px 85px;
+  }
+
+  .luxury-coming__eyebrow {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-bottom: 28px;
+  }
+
+  .luxury-coming__ornament {
+    font-size: 36px;
+    margin-bottom: 20px;
+  }
+
+  .luxury-coming__title {
+    font-size: clamp(35px, 9vw, 43px);
+    letter-spacing: -0.8px;
+    margin-bottom: 22px;
+  }
+
+  .luxury-coming__description {
+    font-size: 12px;
+    line-height: 1.9;
+  }
+
+  .luxury-coming__divider {
+    margin: 28px 0;
+  }
+
+  .luxury-coming__status {
+    font-size: 16px;
+  }
+
+  .luxury-coming__signature {
+    bottom: 25px;
+    font-size: 8px;
+  }
+
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .luxury-coming__link {
+    transition: none;
+  }
+
+}

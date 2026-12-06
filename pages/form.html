@@ -23,7 +23,7 @@
     <title>Veronica Lindo | Agenda Page</title>
     <link rel="icon" href="../assets/logo.webp" type="image/x-icon" />
     <meta name="description" content="Há mais de 5 anos no mercado, atendendo clientes de referência com sites, sistemas web, landing pages e apps sob medida." />
-    <link rel="stylesheet" href="../styles/">
+    <link rel="stylesheet" href="../styles/form.css">
     <link rel="stylesheet" href="../styles/header.css">
     <link rel="stylesheet" href="../styles/footer.css"/>
     
@@ -49,9 +49,181 @@
         </div>
     </header>
 
-    <min>
-        ola
-    </min>
+    
+    <section class="luxury-booking" id="agendamento">
+
+    <div class="luxury-booking__container">
+
+        <!-- Cabeçalho -->
+        <div class="luxury-booking__header">
+
+        <span class="luxury-booking__eyebrow">
+            Seu momento de beleza.
+        </span>
+
+        <h2 class="luxury-booking__title">
+            Agende sua 
+            <span>experiência.</span>
+        </h2>
+
+        <p class="luxury-booking__description">
+            Escolha seu serviço e agende seu momento de cuidado.
+            Será um prazer receber você em nosso espaço.
+        </p>
+
+        <span class="luxury-booking__decoration">♡</span>
+
+        </div>
+
+        <!-- Formulário -->
+        <form class="luxury-booking__form" id="bookingForm">
+
+        <div class="luxury-booking__form-heading">
+            <h3>Faça seu agendamento</h3>
+            <p>Preencha seus dados para solicitar um horário.</p>
+        </div>
+
+        <div class="luxury-booking__grid">
+
+            <!-- Nome -->
+            <div class="luxury-field">
+            <label for="clientName">Nome completo</label>
+            <input
+                type="text"
+                id="clientName"
+                name="name"
+                placeholder="Seu nome"
+                autocomplete="name"
+                required
+            >
+            </div>
+
+            <!-- Telefone -->
+            <div class="luxury-field">
+            <label for="clientPhone">Telefone / WhatsApp</label>
+            <input
+                type="tel"
+                id="clientPhone"
+                name="phone"
+                placeholder="(00) 00000-0000"
+                autocomplete="tel"
+                inputmode="tel"
+                required
+            >
+            </div>
+
+            <!-- Email -->
+            <div class="luxury-field luxury-field--full">
+            <label for="clientEmail">E-mail</label>
+            <input
+                type="email"
+                id="clientEmail"
+                name="email"
+                placeholder="seuemail@exemplo.com"
+                autocomplete="email"
+                required
+            >
+            </div>
+
+            <!-- Data -->
+            <div class="luxury-field">
+            <label for="bookingDate">Data desejada</label>
+            <input
+                type="date"
+                id="bookingDate"
+                name="date"
+                required
+            >
+            </div>
+
+            <!-- Horário -->
+            <div class="luxury-field">
+            <label for="bookingTime">Horário desejado</label>
+            <input
+                type="time"
+                id="bookingTime"
+                name="time"
+                required
+            >
+            </div>
+
+            <!-- Serviço -->
+            <div class="luxury-field luxury-field--full">
+            <label for="bookingService">Serviço desejado</label>
+
+            <select
+                id="bookingService"
+                name="service"
+                required
+            >
+                <option value="" disabled selected>
+                Selecione um serviço
+                </option>
+
+                <option value="Alongamento Tradicional Quadrada">
+                Alongamento Tradicional Quadrada
+                </option>
+
+                <option value="Formatos Europeus">
+                Formatos Europeus
+                </option>
+
+                <option value="Banho de Gel">
+                Banho de Gel
+                </option>
+
+                <option value="Manicure Premium com Gel">
+                Manicure Premium com Gel
+                </option>
+
+                <option value="Pedicure Premium com Gel">
+                Pedicure Premium com Gel
+                </option>
+
+                <option value="Reconstrução de Unhas dos Pés">
+                Reconstrução de Unhas dos Pés
+                </option>
+
+            </select>
+            </div>
+
+            <!-- Observações -->
+            <div class="luxury-field luxury-field--full">
+            <label for="bookingMessage">
+                Observações sobre o serviço
+                <span>(opcional)</span>
+            </label>
+
+            <textarea
+                id="bookingMessage"
+                name="message"
+                rows="4"
+                placeholder="Conte-nos algum detalhe ou preferência sobre o serviço..."
+            ></textarea>
+            </div>
+
+        </div>
+
+        <!-- Botão -->
+        <button
+            type="submit"
+            class="luxury-booking__submit"
+        >
+            <span>Solicitar agendamento</span>
+            <span class="luxury-booking__submit-icon">↗</span>
+        </button>
+
+        <p class="luxury-booking__notice">
+            Seu agendamento será enviado pelo WhatsApp
+            para confirmação de disponibilidade.
+        </p>
+
+        </form>
+
+    </div>
+
+    </section>
+
        
     
     <footer class="footer-section">
@@ -115,6 +287,8 @@
         </div>
 
     </footer>
+
+    <script src="./js/booking.js" defer></script>
 
 
 </body>
