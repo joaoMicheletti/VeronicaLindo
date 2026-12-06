@@ -2,6 +2,10 @@
 /* =====================================
    SERVICES SECTION
 ===================================== */
+*{
+    margin: 0;
+    padding: 0;
+}
 
 .services-section {
     margin-top: 100px;
