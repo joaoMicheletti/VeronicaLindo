@@ -13,7 +13,6 @@
 
 .luxury-page {
     position: relative;
-    margin-top: 130px;
 
     display: flex;
     align-items: center;
@@ -52,6 +51,8 @@
 /* Main container */
 
 .luxury-page__container {
+  
+    margin-top: 130px;
     position: relative;
     z-index: 1;
 
