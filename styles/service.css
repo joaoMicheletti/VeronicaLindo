@@ -6,11 +6,15 @@
     margin: 0;
     padding: 0;
 }
+body {
+    background: #171211;
+}
 
 .services-section {
     margin-top: 100px;
     width: 100%;
     box-sizing: border-box;
+    background-color: #171211;;
 }
 
 /* CABEÇALHO */
@@ -64,7 +68,7 @@
 .services-divider span {
     width: 45px;
     height: 1px;
-    background: #c9a58f;
+    background: #171211;
 }
 
 .services-divider i {
@@ -87,7 +91,7 @@
 /* CARDS */
 
 .services-card {
-    background: #fff;
+    background: #171211;
     border: 1px solid rgba(181, 139, 120, 0.15);
     overflow: hidden;
     transition: transform 0.4s ease, box-shadow 0.4s ease;
