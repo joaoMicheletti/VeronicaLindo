@@ -9,7 +9,7 @@
 .luxury-hero {
   position: relative;
   width: 100%;
-  min-height: 420px;
+  min-height: 580px;
   height: clamp(420px, 34vw, 560px);
   overflow: hidden;
   isolation: isolate;
