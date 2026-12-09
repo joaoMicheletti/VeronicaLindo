@@ -2,6 +2,8 @@
 /* =========================================
    LUXE NAIL STUDIO — COMING SOON
 ========================================= */
+
+
 *{
   margin: 0;
 }
@@ -124,7 +126,15 @@
 
     background: #d9aaa7;
 }
-
+.fotoPerfilVeronicaAbout {
+    width: 200px;
+    margin-bottom: 50px;
+    border-radius: 10px;
+    box-shadow: black 2px 1px 20px 5px;
+}
+.fotoPerfilVeronicaAbout:hover {
+    box-shadow: white 0px 1px 10px 2px;
+}
 /* Description */
 
 .luxury-page__description {
