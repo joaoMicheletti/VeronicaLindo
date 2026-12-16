@@ -67,11 +67,7 @@
 
 @media(max-width: 700px){
 
-    .indexMain {
-        background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-                    url("../assets/homebg1.webp") center / cover no-repeat;
     
-    }
 
     .containerMain{
         width: 100%;
