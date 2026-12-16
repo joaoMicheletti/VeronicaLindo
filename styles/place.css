@@ -151,11 +151,13 @@
 
   .luxury-hero__overlay {
     background: linear-gradient(
-      90deg,
-      rgba(18, 14, 14, 0.96) 0%,
-      rgba(18, 14, 14, 0.85) 48%,
-      rgba(18, 14, 14, 0.25) 100%
-    );
+    90deg,
+    #f1decfea 0%,
+    #f1decfea 0%, 28%,
+    #f1decfea 0%, 43%,
+    #f1decfea 0%, 70%,
+    #f1decfea 0%, 100%
+  );
   }
 }
 
@@ -202,9 +204,11 @@
   .luxury-hero__overlay {
     background: linear-gradient(
       90deg,
-      rgba(18, 14, 14, 0.94) 0%,
-      rgba(18, 14, 14, 0.82) 65%,
-      rgba(18, 14, 14, 0.55) 100%
+      #f1decfea 0%,
+      #f1decfea 0%, 28%,
+      #f1decfea 0%, 43%,
+      #f1decfea 0%, 70%,
+      #f1decfea 0%, 100%
     );
   }
 
@@ -216,5 +220,15 @@
 @media (prefers-reduced-motion: reduce) {
   .luxury-hero__link {
     transition: none;
+  }
+  .luxury-hero__overlay {
+    background: linear-gradient(
+      90deg,
+      #f1decfea 0%,
+      #f1decfea 0%, 28%,
+      #f1decfea 0%, 43%,
+      #f1decfea 0%, 70%,
+      #f1decfea 0%, 100%
+    );
   }
 }
