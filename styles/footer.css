@@ -180,6 +180,9 @@
     .footer-navigation {
         gap: 20px;
     }
+    .footer-brand-logo {
+        width: 40px;
+    }
 }
 
 /* CELULARES */
@@ -190,7 +193,7 @@
     }
 
     .footer-brand-logo {
-        width: 60px;
+        width: 40px;
     }
 
     .footer-navigation {
