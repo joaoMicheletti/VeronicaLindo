@@ -199,9 +199,4 @@
   }
 }
 
-@media (prefers-reduced-motion: reduce) {
-  .luxury-hero__link {
-    transition: none;
-  }
-  
-}
+
