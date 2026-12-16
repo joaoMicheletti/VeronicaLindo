@@ -7,14 +7,14 @@
     padding: 0;
 }
 body {
-    background: #171211;
+    background: #ffffff;
 }
 
 .services-section {
     margin-top: 100px;
     width: 100%;
     box-sizing: border-box;
-    background-color: #171211;;
+    background-color: #ffffff;;
 }
 
 /* CABEÇALHO */
@@ -27,7 +27,7 @@ body {
 
 .services-subtitle {
     display: block;
-    color: #ad826f;
+    color: #000000;
     font-size: 11px;
     letter-spacing: 4px;
     font-weight: 600;
@@ -35,7 +35,7 @@ body {
 }
 
 .services-heading h2 {
-    color: #38272b;
+    color: #000000;
     font-family: Georgia, serif;
     font-size: clamp(38px, 5vw, 58px);
     font-weight: 400;
@@ -43,12 +43,12 @@ body {
 }
 
 .services-heading h2 span {
-    color: #b58b78;
+    color: #000000;
     font-style: italic;
 }
 
 .services-heading p {
-    color: #82736e;
+    color: #000000;
     font-size: 15px;
     line-height: 1.9;
     max-width: 570px;
@@ -68,11 +68,11 @@ body {
 .services-divider span {
     width: 45px;
     height: 1px;
-    background: #171211;
+    background: #000000;
 }
 
 .services-divider i {
-    color: #b58b78;
+    color: #000000;
     font-size: 20px;
     font-style: normal;
 }
@@ -91,7 +91,7 @@ body {
 /* CARDS */
 
 .services-card {
-    background: #171211;
+    background: #ffffff;
     border: 1px solid rgba(181, 139, 120, 0.15);
     overflow: hidden;
     transition: transform 0.4s ease, box-shadow 0.4s ease;
@@ -194,13 +194,12 @@ body {
     justify-content: center;
     gap: 20px;
     padding: 16px 35px;
-    background: #704c58;
-    color: #fff;
+    background: #F5F5DC;
+    color: #030303;
     text-decoration: none;
     font-size: 12px;
     letter-spacing: 1.5px;
     transition: all 0.35s ease;
-    border: 1px solid #704c58;
 }
 
 .services-button:hover {

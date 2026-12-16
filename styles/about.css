@@ -31,24 +31,13 @@
 
     overflow: clip;
 
-    background: #171211;
-    color: #fff;
+    background: #ffffff;
+    color: #000000;
 }
 
 /* Background glow */
 
-.luxury-page__glow {
-    position: absolute;
-    inset: 0;
-    pointer-events: none;
 
-    background:
-        radial-gradient(
-            circle at 50% 45%,
-            rgba(217, 170, 167, 0.10),
-            transparent 55%
-        );
-}
 
 /* Main container */
 
@@ -74,14 +63,12 @@
 /* Brand label */
 
 .luxury-page__label {
-    margin-bottom: 55px;
-
     font-family: Arial, sans-serif;
     font-size: 10px;
     font-weight: 400;
     letter-spacing: 4px;
 
-    color: #d9aaa7;
+    color: #000000;
 }
 
 /* Symbol */
@@ -124,16 +111,15 @@
 
     margin: 38px 0;
 
-    background: #d9aaa7;
+    background: #000000;
 }
 .fotoPerfilVeronicaAbout {
-    width: 200px;
+    width: 300px;
     margin-bottom: 50px;
     border-radius: 10px;
-    box-shadow: black 2px 1px 20px 5px;
 }
 .fotoPerfilVeronicaAbout:hover {
-    box-shadow: white 0px 1px 10px 2px;
+    box-shadow: #d9aaa7 0px 1px 10px 2px;
 }
 /* Description */
 
@@ -144,11 +130,11 @@
     margin: 0;
 
     font-family: Arial, sans-serif;
-    font-size: 13px;
+    font-size: 14px;
     font-weight: 400;
     line-height: 2;
 
-    color: rgba(255, 255, 255, 0.65);
+    color: rgba(0, 0, 0, 0.65);
 }
 
 /* Bottom content */
@@ -170,7 +156,7 @@
     font-size: 17px;
     font-style: italic;
 
-    color: #d9aaa7;
+    color: #000000;
 }
 
 /* Back link */
@@ -188,7 +174,7 @@
     font-size: 10px;
     letter-spacing: 2px;
 
-    color: #fff;
+    color: #000000;
     text-decoration: none;
 
     transition: color 0.3s ease;

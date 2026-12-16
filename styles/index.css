@@ -9,7 +9,7 @@
 
 
 .indexMain {
-    background-image: url(../assets/homebg.webp);
+    background-image: url(../assets/homebg1.webp);
     background-position: center center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -40,7 +40,7 @@
 .description {
     padding: 10px;
     text-align: center;
-    color: rgb(255, 255, 255);
+    color: rgb(5, 5, 5);
     margin-bottom: 20px;
     font-size: 15px;
     font-family: "Cinzel";
@@ -69,7 +69,7 @@
 
     .indexMain {
         background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
-                    url("../assets/homebg.webp") center / cover no-repeat;
+                    url("../assets/homebg1.webp") center / cover no-repeat;
     
     }
 

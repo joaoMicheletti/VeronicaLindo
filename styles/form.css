@@ -15,8 +15,8 @@
 .luxury-booking {
   width: 100%;
   padding: clamp(55px, 8vw, 100px) 5%;
-  background: #171211;
-  color: #fff;
+  background: #ffffff;
+  color: #0c0c0c;
   overflow: hidden;
   box-sizing: border-box;
 }
@@ -53,7 +53,7 @@
   margin-bottom: 20px;
   font-size: 10px;
   letter-spacing: 2px;
-  color: #d7aaa5;
+  color: #000000;
 }
 
 .luxury-booking__title {
@@ -66,14 +66,14 @@
 
 .luxury-booking__title span {
   display: block;
-  color: #d9aaa7;
+  color: #000000;
 }
 
 .luxury-booking__description {
   max-width: 350px;
   font-size: 13px;
   line-height: 1.9;
-  color: rgba(255,255,255,.7);
+  color: rgba(0, 0, 0, 0.7);
 }
 
 .luxury-booking__decoration {
@@ -81,7 +81,7 @@
   margin-top: 30px;
   font-family: Georgia, serif;
   font-size: 60px;
-  color: #d9aaa7;
+  color: #000000;
 }
 
 /* =========================================
@@ -92,8 +92,8 @@
   width: 100%;
   min-width: 0;
   padding: clamp(22px, 4vw, 42px);
-  background: #211a19;
-  border: 1px solid rgba(217,170,167,.18);
+  background: #F5F5DC;;
+  border: 1px solid rgba(177, 136, 133, 0.18);
 }
 
 .luxury-booking__form-heading {
@@ -111,7 +111,7 @@
   margin: 0;
   font-size: 12px;
   line-height: 1.7;
-  color: rgba(255,255,255,.55);
+  color: rgba(0, 0, 0, 0.55);
 }
 
 /* =========================================
@@ -139,11 +139,11 @@
   font-size: 11px;
   font-weight: 500;
   letter-spacing: .3px;
-  color: #e7cfcd;
+  color: #000000;
 }
 
 .luxury-field label span {
-  color: rgba(255,255,255,.4);
+  color: rgba(0, 0, 0, 0.904);
   font-size: 10px;
 }
 
@@ -161,12 +161,12 @@
   min-height: 48px;
   padding: 13px 14px;
 
-  border: 1px solid rgba(255,255,255,.12);
+  border: 1px solid rgba(0, 0, 0, 0.12);
   border-radius: 0;
   outline: none;
 
-  background: #191413;
-  color: #fff;
+  background: #ffffff;
+  color: #030303;
 
   font-family: Arial, sans-serif;
   font-size: 13px;
@@ -182,13 +182,13 @@
 
 .luxury-field input::placeholder,
 .luxury-field textarea::placeholder {
-  color: rgba(255,255,255,.35);
+  color: rgba(0, 0, 0, 0.35);
 }
 
 .luxury-field input:focus,
 .luxury-field select:focus,
 .luxury-field textarea:focus {
-  border-color: #d9aaa7;
+  border-color: #000000;
 }
 
 .luxury-field select {
@@ -216,10 +216,10 @@
   margin-top: 28px;
   padding: 14px 18px;
 
-  border: 1px solid #d9aaa7;
+  border: 1px solid #000000;
   border-radius: 0;
 
-  background: #d9aaa7;
+  background: #ccaaa7;
   color: #211a19;
 
   font-size: 12px;
@@ -232,7 +232,7 @@
 
 .luxury-booking__submit:hover {
   background: transparent;
-  color: #d9aaa7;
+  color: #000000;
 }
 
 .luxury-booking__submit-icon {
@@ -244,7 +244,7 @@
   font-size: 10px;
   line-height: 1.7;
   text-align: center;
-  color: rgba(255,255,255,.45);
+  color: rgba(0, 0, 0, 0.45);
 }
 
 /* =========================================
