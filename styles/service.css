@@ -283,3 +283,8 @@ body {
         animation: none !important;
     }
 }
+
+.preco {
+    color: #b28a76;
+    font-size: bold;
+}
